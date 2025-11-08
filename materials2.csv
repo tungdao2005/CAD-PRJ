@@ -1,0 +1,107 @@
+name,density,yield_strength,modulus,carbon_footprint
+Aluminium 6061,2700,275,69,8.5
+Aluminium 7075,2810,503,71,9.0
+Steel A36,7850,250,210,2.1
+Stainless Steel 304,8000,215,200,6.1
+Stainless Steel 316,8000,205,200,6.5
+Carbon Steel (quenched),7850,800,210,2.1
+Tool Steel (A2),7850,1000,210,2.3
+Copper (pure),8960,70,117,3.5
+Brass (70/30),8450,200,100,3.2
+Bronze (Cu-Sn),8800,240,110,3.4
+Titanium Grade 2,4500,275,105,20.0
+Titanium Ti-6Al-4V,4430,880,114,25.0
+Nickel (pure),8900,140,200,8.0
+Inconel 718,8190,1030,206,22.0
+Magnesium AZ31,1730,200,45,6.0
+Cast Iron (grey),7200,200,170,1.8
+Ductile Iron,7500,400,170,2.0
+Lead (pure),11340,18,16,1.5
+Zinc (pure),7135,110,96,2.2
+Tin (pure),7300,14,50,1.8
+Titanium Beta,4600,600,95,22.0
+High Strength Low Alloy (HSLA),7850,450,210,2.2
+Maraging Steel,7850,2000,210,3.0
+Aluminium 2024,2780,483,73,8.8
+Aluminium 5052,2680,215,70,8.4
+Stainless Steel 430,7700,310,200,5.8
+Cold-Rolled Steel,7850,350,210,2.1
+Hot-Rolled Steel,7900,300,210,2.1
+Spring Steel,7850,1200,210,2.4
+S45C Steel,7850,620,210,2.2
+Glass (Soda-lime),2500,33,70,0.9
+Borosilicate Glass,2230,52,64,1.1
+Tempered Glass,2500,120,70,1.2
+Silicon Carbide (SiC),3210,300,410,3.5
+Alumina Ceramic (Al2O3),3960,300,380,2.8
+Zirconia (ZrO2),6050,900,200,6.0
+Silicon (monocrystalline),2330,170,130,8.0
+Concrete (normal),2400,40,25,0.13
+Reinforced Concrete,2500,50,25,0.15
+High Strength Concrete,2500,70,30,0.18
+Brick (clay),1800,5,2,0.25
+Mortar,2100,8,3,0.12
+Wood Oak (air-dry),700,90,12,0.5
+Wood Pine (air-dry),500,40,9,0.4
+Balsa Wood,160,10,3,0.2
+Plywood (birch),600,35,10,0.6
+Particleboard,650,20,6,0.9
+Cork,240,2,0.05,0.4
+Polyethylene HDPE,950,25,0.8,2.0
+Polyethylene LDPE,920,12,0.2,2.0
+Polypropylene,910,30,1.5,1.9
+Polystyrene (rigid),1050,30,3,3.0
+ABS,1040,35,2.4,3.2
+PVC (rigid),1380,50,3,2.5
+Nylon 6,1140,75,2.7,4.5
+PTFE (Teflon),2200,30,0.5,6.0
+Polycarbonate,1200,70,2.4,3.8
+Epoxy Resin (cured),1200,60,3.0,4.2
+Phenolic Resin,1350,80,4.0,5.0
+Carbon Fiber Epoxy (unidirectional),1600,1500,150,20.0
+Glass Fiber Epoxy (GFRP),2000,500,40,6.5
+Kevlar Composite,1450,2900,70,10.0
+Concrete (lightweight),1600,20,18,0.10
+Aerated Autoclaved Concrete,600,5,5,0.06
+Expanded Polystyrene (EPS),30,0.1,0.001,3.5
+PU Rigid Foam,50,0.5,0.01,5.0
+PU Flexible Foam,40,0.02,0.002,4.0
+Rubber Natural,920,15,0.01,2.2
+Silicone Rubber,1200,8,0.01,3.6
+Glass Wool Insulation,120,0.5,0.02,1.8
+Rock Wool Insulation,140,1.0,0.03,1.5
+Hempcrete,400,1.5,0.5,0.2
+Mycelium Composite,150,0.3,0.05,0.1
+Bio-based PLA (polymer),1240,60,3.5,1.8
+Bio-based PHA,1250,45,4.0,3.0
+Cast Aluminum (sand),2700,150,70,8.0
+Die-cast Aluminum,2700,220,70,8.6
+Forged Steel,7850,800,210,2.4
+Solder (SnPb),7300,35,35,1.7
+Solder (lead-free),7750,45,50,2.5
+Graphite (isotropic),2200,40,10,2.0
+Graphene (stacked),2200,1300,1000,15.0
+Mild Steel (rebar),7850,400,210,2.0
+Wrought Iron,7800,250,190,2.0
+Electroplated Copper,8960,60,117,3.8
+Aluminium Foam,250,5,1,10.0
+Copper Foam,900,15,10,9.0
+Stainless Steel 2205 (duplex),7800,550,200,5.9
+Glass Ceramic (porcelain),2600,80,60,1.2
+Optical Glass (fused silica),2200,60,72,1.5
+Lead Glass (radiation),5500,40,60,2.2
+Soda-lime Float Glass,2530,45,70,0.9
+Electroless Nickel Coating,8400,400,200,4.0
+Zircaloy,6500,380,110,12.0
+Monel 400,8600,240,200,10.0
+Bronze Phosphor,8800,350,115,3.6
+Aluminium Bronze,8700,500,120,4.0
+Stainless Steel 17-4PH,7700,1200,200,6.2
+High Density Polyethylene (UHMW),930,40,0.8,2.2
+Recycled Steel (typical),7850,250,210,0.6
+Recycled Aluminium,2700,200,69,1.5
+Recycled Plastic (mixed),950,20,1.0,0.8
+Biochar-Infused Concrete,2450,45,28,0.08
+Concrete with GGBS,2400,50,30,0.09
+Geopolymer Concrete,2400,55,32,0.07
+Ferrock (steel dust cement),2500,80,35,-0.2
